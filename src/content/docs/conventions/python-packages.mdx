@@ -7,7 +7,7 @@ sidebar:
 
 ## Names
 
-- **An import name never carries the organization's name.** A distribution may, as `tailstory-<name>`; `module-name` under `[tool.uv.build-backend]` sets the import name when the two differ.
+- **An import name never carries the organization's name.** A distribution may, as `tailstory-<name>`; `name` under `[tool.flit.module]` sets the import name when the two differ.
 
 ## Layout
 
@@ -20,7 +20,7 @@ sidebar:
 
 ## pyproject.toml
 
-- **The build backend is `uv_build`.**
+- **The build backend is `flit_core`.** `requires = ["flit_core>=4,<5"]`, `build-backend = "flit_core.buildapi"`.
 - **`requires-python` is `>=3.14`.**
 - **HTTP goes through `niquests`.**
 - **Dependency groups are `dev`, `docs` and `tests`.**
